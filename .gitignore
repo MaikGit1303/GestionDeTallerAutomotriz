@@ -1,0 +1,72 @@
+############################################################################################
+# ASP.NET Core: Ignorar archivos de Visual Studio, binarios de compilación y temporales
+############################################################################################
+
+# Directorios de compilación y artefactos (LO MÁS IMPORTANTE)
+# Los archivos en estas carpetas cambian constantemente y no deben subirse a Git.
+[Bb]in/
+[Oo]bj/
+dist/
+build/
+
+# Paquetes NuGet (Dependencias)
+# El directorio donde se guardan los paquetes NuGet restaurados.
+.nuget/
+**/packages/
+**/PackageTmp/
+
+# Archivos de la solución y proyecto (archivos de usuario local)
+# Estos archivos contienen configuraciones personales que no deben compartirse.
+*.user
+*.suo
+*.sln.docstates
+*.vshost.*
+*.vssscc
+*.vspscc
+*.bak
+*.resharper
+
+# Directorios temporales y de usuario de Visual Studio
+# La carpeta .vs es donde VS guarda datos de caché y usuario.
+.vs/
+
+# Base de datos de pruebas/local (si usas una base de datos local en desarrollo)
+*.mdf
+*.ldf
+*.sdf
+
+# Configuración de IIS Express y Debug
+*.config
+*.log
+[Dd]ebug/
+[Rr]elease/
+
+# Archivos temporales de Entity Framework Core (Si se usa SQLite o scripts)
+ef*.sql
+*.sqlite
+*.db
+
+# Archivos generados por AutoMapper o herramientas de scaffolding (si aplica)
+# Generalmente no es necesario, pero como precaución:
+# Repuestos.g.props
+# Facturas.g.props
+
+# Archivos de caché de dependencias (para sistemas Linux/macOS)
+project.lock.json
+
+# Archivos específicos de VS Code (si usas VS Code para el desarrollo)
+.vscode/
+
+# Ignorar archivos del sistema operativo
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+
+############################################################################################
+# Git Flow / Estándar de ramas
+############################################################################################
+
+# Si usas Git Flow, generalmente quieres ignorar las ramas que son solo locales
+# Sin embargo, las ramas de Git Flow son rastreadas, por lo que esta sección es más conceptual
+# y a menudo no es necesaria a menos que tengas un flujo de trabajo muy específico de ramas locales.
